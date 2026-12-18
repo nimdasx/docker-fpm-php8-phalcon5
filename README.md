@@ -1,18 +1,18 @@
 # docker fpm php-8 phalcon-5
 
-Docker image PHP-FPM 8 multi-version (PHP 8.5 & PHP 8.3) dengan Phalcon 5.23 dan ekstensi pendukung umum (MySQL, PostgreSQL, Redis, SQL Server, GD, Zip, IonCube, dll.).
+Docker image PHP-FPM 8 multi-version (PHP 8.5 & PHP 8.3) dengan Phalcon 5.24 dan ekstensi pendukung umum (MySQL, PostgreSQL, Redis, SQL Server, GD, Zip, IonCube, dll.).
 
 ## Tag Image
 
 | Versi PHP | Versi Phalcon | Tag Docker Hub | Tag GHCR | Keterangan |
 | :--- | :--- | :--- | :--- | :--- |
-| **8.5** | `5.23.0` | `nimdasx/fpm-php8-phalcon5:8.5`, `latest` | `ghcr.io/nimdasx/fpm-php8-phalcon5:8.5`, `latest` | Default / Latest |
-| **8.3** | `5.23.0` | `nimdasx/fpm-php8-phalcon5:8.3` | `ghcr.io/nimdasx/fpm-php8-phalcon5:8.3` | Stable PHP 8.3 |
+| **8.5** | `5.24.1` | `nimdasx/fpm-php8-phalcon5:8.5`, `latest` | `ghcr.io/nimdasx/fpm-php8-phalcon5:8.5`, `latest` | Default / Latest |
+| **8.3** | `5.24.1` | `nimdasx/fpm-php8-phalcon5:8.3` | `ghcr.io/nimdasx/fpm-php8-phalcon5:8.3` | Stable PHP 8.3 |
 
 ---
 
 ## Catatan
-- Phalcon 5.23 kompatibel dengan PHP 8.3 dan PHP 8.5.
+- Phalcon 5.24 kompatibel dengan PHP 8.3 dan PHP 8.5.
 - Multibuilder lokal dan remote cek [panduan docker buildx](https://github.com/nimdasx/gits/blob/main/docker.md#lokal-builder-for-amd64-remote-builder-for-arm64).
 
 ---
@@ -46,7 +46,7 @@ Tersedia script `build.sh` untuk mempermudah proses build:
 docker buildx build \
   --platform linux/amd64,linux/arm64 \
   --build-arg PHP_VERSION=8.5 \
-  --build-arg PHALCON_VERSION=5.23.0 \
+  --build-arg PHALCON_VERSION=5.24.1 \
   -t ghcr.io/nimdasx/fpm-php8-phalcon5:8.5 \
   -t ghcr.io/nimdasx/fpm-php8-phalcon5:latest \
   -t nimdasx/fpm-php8-phalcon5:8.5 \
@@ -60,7 +60,7 @@ docker buildx build \
 docker buildx build \
   --platform linux/amd64,linux/arm64 \
   --build-arg PHP_VERSION=8.3 \
-  --build-arg PHALCON_VERSION=5.23.0 \
+  --build-arg PHALCON_VERSION=5.24.1 \
   -t ghcr.io/nimdasx/fpm-php8-phalcon5:8.3 \
   -t nimdasx/fpm-php8-phalcon5:8.3 \
   --push .

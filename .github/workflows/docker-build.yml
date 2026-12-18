@@ -20,7 +20,7 @@ on:
         description: 'Versi Phalcon'
         required: true
         type: string
-        default: '5.23.0'
+        default: '5.24.1'
 
 permissions:
   contents: read
@@ -79,7 +79,7 @@ jobs:
           SUFFIX="${{ matrix.platform.suffix }}"
           OWNER_LC=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
           
-          PHALCON_VER="${INPUT_PHALCON_VERSION:-5.23.0}"
+          PHALCON_VER="${INPUT_PHALCON_VERSION:-5.24.1}"
           echo "phalcon_version=${PHALCON_VER}" >> $GITHUB_OUTPUT
           
           TAGS="ghcr.io/${OWNER_LC}/fpm-php8-phalcon5:${PHP_VER}-${SUFFIX}"

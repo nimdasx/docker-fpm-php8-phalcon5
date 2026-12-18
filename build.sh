@@ -12,7 +12,7 @@ YELLOW='\033[1;33m'
 RED='\033[0;31m'
 NC='\033[0m' # No Color
 
-PHALCON_VERSION="${PHALCON_VERSION:-5.23.0}"
+PHALCON_VERSION="${PHALCON_VERSION:-5.24.1}"
 REGISTRY_DOCKERHUB="nimdasx/fpm-php8-phalcon5"
 REGISTRY_GHCR="ghcr.io/nimdasx/fpm-php8-phalcon5"
 
@@ -34,7 +34,7 @@ print_usage() {
     echo "  $0 8.5                     # Build lokal PHP 8.5 untuk platform lokal"
     echo "  $0 8.3 --push              # Build multi-platform dan push PHP 8.3"
     echo "  $0 all --push              # Build multi-platform dan push semua versi"
-    echo "  PHALCON_VERSION=5.23.0 $0 all"
+    echo "  PHALCON_VERSION=5.24.1 $0 all"
 }
 
 # Parsing argumen
